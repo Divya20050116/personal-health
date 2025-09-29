@@ -1,0 +1,26 @@
+.progress-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 100px;
+  margin: 10px;
+}
+
+.progress-circle {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 6px solid #4CAF50; /* default, overridden by inline style */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  margin: 0 auto 10px;
+}
+.progress-card input[type="range"] {
+  width: 100%;
+  margin-top: 10px;
+  cursor: pointer;
+}

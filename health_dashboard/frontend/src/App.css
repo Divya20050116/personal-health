@@ -1,0 +1,37 @@
+.chat-container {
+  width: 400px;
+  margin: 20px auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 10px;
+  background: #f9f9f9;
+}
+
+.message {
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 6px;
+}
+
+.user {
+  background: #d1f7c4;
+  text-align: right;
+}
+
+.bot {
+  background: #e4e6eb;
+  text-align: left;
+}
+.input-box {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #720f7b;
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.input-box:focus {
+  border-color: rgb(95, 2, 82);
+}
